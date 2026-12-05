@@ -1,0 +1,2 @@
+# Jemma_Ethiopia_Soil-Erosion-Driven_-Carbon-Loss-Greenhouse-Gas-Emission_GEE
+This Google Earth Engine (GEE) script provides a spatial assessment of soil erosion and erosion-driven carbon loss in the Jemma Sub-Basin, Central Ethiopia.The workflow integrates the RUSLE, soil organic carbon (SOC) concentration data, LULC information, and topographic factors to quantify soil loss and associated carbon and CO₂ losses. 
